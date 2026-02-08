@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+token.json
+credentials.json
+data/events.parquet
+data/checkpoint.json
+logs/
+.DS_Store
